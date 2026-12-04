@@ -116,7 +116,7 @@ src/
 
 - Planned the masked architecture and the data split between public and confidential fields.
 - Generated the React component structure, the Deluge sync and RFQ logging scripts, and the theme CSS.
-- Iterated on the UI design from screenshots and fixed layout issues.
+- Iterated on the UI design and fixed layout issues.
 
 ## Disclaimer
 
